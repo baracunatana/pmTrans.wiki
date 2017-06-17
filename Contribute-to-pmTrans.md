@@ -1,4 +1,4 @@
-pmTrans is a free software (free as in free beer and as in free speech). As any free software, pmTrans is free for you to download, use, distribute, and modify to your liking FREE OF CHARGE. Because of this, pmTrans does not represent any income to the developers of the software. If you like this software, and want to contribute to the project, there are many ways to give back. And the good news is that most of them won't cost you a dime!
+pmTrans is a free software (free as in free beer and as in free speech). As any free software, pmTrans is free for you to download, use, distribute, and modify to your liking FREE OF CHARGE. Because of this, pmTrans does not represent any income to the developers of the software. If you like this software, and want to contribute to the project, there are many ways to give back.
 
 # Buy the developer a beer
 You can make a donation of any amount using [paypal](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=JHGRKKKAA5UVU).
